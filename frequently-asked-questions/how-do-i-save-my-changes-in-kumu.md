@@ -24,7 +24,13 @@ If you're importing data, then all elements, connection and profile information 
 **Note:** If you imported your data through [Excel](../guides/import/excel-csv.md) or [JSON file](../guides/import/blueprints.md#import-a-json-file), you can continue editing in Kumu as per the steps in the section "Entering data by hand" above. If you imported your data through [Google Sheets](../guides/import/google-sheets.md) or [remote JSON link](../guides/import/blueprints.md#set-a-remote-json-link) you cannot edit in Kumu directly, and all changes must be made in either of those sources directly.&#x20;
 {% endhint %}
 
-## 2. Basic & Advanced Editor
+## 2. Direct decorations
+
+[Direct decorations](../guides/direct-decorations.md) let you style a single element or connection at a time. To use them, hover over the element or connection and click the pencil icon that appears. This opens the Direct Decorations menu, where your changes save automatically.\
+\
+**Note**: Direct decorations aren’t available for data [imported from Google Sheets](../guides/import/#google-sheets).
+
+## 3. Basic & Advanced Editor
 
 Clicking Settings on the left side of your map opens the [Basic Editor](../overview/view-editors.md#basic-editor) & the [Advanced Editor](../overview/advanced-editor-hub/). Here is where you work on the visualization of your map by creating [decorations](../guides/decorate.md), updating [the structure of your map](../overview/view-editors.md#connect-by), or creating [controls](../guides/controls.md).&#x20;
 
@@ -38,7 +44,7 @@ Whether you're using the Basic Editor or the Advanced Editor, Kumu **does not** 
 
 ## 3. Map description
 
-To save the changes in your map description, simply click the blue "Done" button at the bottom of the map description.
+To save the changes in your map description on the left, simply click the blue "Done" button at the bottom of the map description.
 
 ## 4. Project Settings
 
